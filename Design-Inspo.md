@@ -1,6 +1,6 @@
 [Image Candidates](https://www.wallpaperflare.com/laptop-computer-on-desktop-technology-creative-design-designer-wallpaper-wowpb/download/3840x2160)
 
-[Page w/ Video Background](https://jhortizuela21.wixsite.com/my-site-4)
+[Mock Page w/ Video Background](https://jhortizuela21.wixsite.com/my-site-4)
 
 [Color Palette](https://coolors.co/afc6d0-c0dae5-d6d5db-e1d3d6-ebd0d1-edd4d5)
 
