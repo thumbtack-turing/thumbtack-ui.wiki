@@ -1,3 +1,13 @@
-https://www.npmjs.com/package/react-draggable
+[Draggable](https://www.npmjs.com/package/react-draggable)
 
-https://www.npmjs.com/package/vue-draggable-resizable#live-playground
+[Draggable-Resizable](https://www.npmjs.com/package/vue-draggable-resizable#live-playground)
+
+[Styled Components](https://styled-components.com/)
+
+[Responsive Mixin](https://gist.github.com/maxluster/168e650267bac9faaafd)
+
+[React Elastic Carousel](https://www.npmjs.com/package/react-elastic-carousel)
+
+[React Scroll](https://www.npmjs.com/package/react-scroll)
+
+[GSAP](https://greensock.com/get-started/)
