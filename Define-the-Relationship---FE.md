@@ -3,7 +3,7 @@ Schedule
 - Thu 12/2 - after standup - code architecture, user stories & tasks for MVP
 - Fri 12/3 - 7pm, earlier block if possible
 - Sat 12/4 - 2-4 pm
-- Sun 12/5 - 2-6 pm, possibly 1
+- Sun 12/5 - standup w/ BE @ 12; 2-6 pm
 - Mon 12/6
 - Tue 12/7
 - Wed 12/8
