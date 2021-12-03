@@ -34,26 +34,25 @@ https://frontend.turing.edu/lessons/module-3/user-stories.html
 # PR Template 1
 
 ### Linked Issue(s)
-- Closes 
+- Closes #
+
+### Testing
+- n/a
 
 ### Refactors 
-- 
+- n/a
 
 ### Technical Debt
-- 
+- n/a
 
 ### Other Comments, Concerns, or Questions
-- 
+- n/a
 
 ### Checklist
-- [ ] My code follows the style guidelines of this project
 - [ ] I have performed a self-review of my own code
+- [ ] My code follows the style guidelines of this project
 - [ ] I have commented my code, particularly in hard-to-understand areas
-- [ ] I have made corresponding changes to the documentation
-- [ ] My changes generate no new warnings
-- [ ] I have added tests that prove my fix is effective or that my feature work
-- [ ] New and existing unit tests pass locally with my changes
-- [ ] Any dependent changes have been merged and published in downstream modules
+- [ ] My changes generate no new console errors
 
 # Pull Request Template 2
 ## Description
